@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "dwaisclient",
+  "version": "${version}",
+  "name": "Dwais Client",
+  "description": "Basit Minecraft hile istemcisi",
+  "environment": "client",
+  "entrypoints": { "client": ["com.dwais.client.DwaisClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
